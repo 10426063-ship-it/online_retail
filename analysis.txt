@@ -1,0 +1,80 @@
+
+=======================================================
+Overall
+=======================================================
+
+Date range: from 0001-01-01 00:00:00 to 9999-01-01 00:00:00
+
+Total valid transactions: 414831
+Total transactions in date range: 414831
+
+Uncancelled transaction count: 405541
+Revenue: 8630514.58 sterlings
+
+Top products by revenue:
+   WHITE HANGING HEART T-LIGHT HOLDER       151624.31 sterlings
+   REGENCY CAKESTAND 3 TIER                 143893.35 sterlings
+   JUMBO BAG RED WHITE SPOTTY               85395.90 sterlings
+   ASSORTED COLOUR BIRD ORNAMENT            70493.83 sterlings
+   RETRO SPOT CAKE STAND                    41718.34 sterlings
+
+Top products by quantity:
+   PACK OF 72 RETRO SPOT CAKE CASES         57570 units
+   WHITE HANGING HEART T-LIGHT HOLDER       56915 units
+   WORLD WAR 2 GLIDERS ASSTD DESIGNS        54754 units
+   JUMBO BAG RED WHITE SPOTTY               48802 units
+   BROCADE RING PURSE                       48166 units
+
+Cancelled transaction count: 9290
+
+Top products by quantity cancelled:
+   ROTATING SILVER ANGELS T-LIGHT HLDR      9363 units cancelled
+   SET/6 FRUIT SALAD PAPER CUPS             7128 units cancelled
+   SET/6 FRUIT SALAD  PAPER PLATES          7008 units cancelled
+   POP ART PEN CASE & PENS                  5184 units cancelled
+   BLACK SILVER FLOWER T-LIGHT HOLDER       5040 units cancelled
+
+=======================================================
+Monthly revenue
+=======================================================
+
+    12/2009       669263.72 sterlings
+    01/2010       528797.82 sterlings
+    02/2010       496577.78 sterlings
+    03/2010       664594.19 sterlings
+    04/2010       585276.47 sterlings
+    05/2010       594244.44 sterlings
+    06/2010       630428.90 sterlings
+    07/2010       581726.53 sterlings
+    08/2010       593583.22 sterlings
+    09/2010       806177.31 sterlings
+    10/2010       1011488.19 sterlings
+    11/2010       1159349.71 sterlings
+    12/2010       309006.30 sterlings
+
+=======================================================
+Top customers by revenue
+=======================================================
+
+    18102          343764.35 sterlings
+    14646          247613.50 sterlings
+    14156          184785.75 sterlings
+    14911          139531.54 sterlings
+    13694          131015.39 sterlings
+
+=======================================================
+Validation
+=======================================================
+
+Valid row count:               414831
+Invalid row count:             110630
+
+Invalid "TransactionID" count: 3
+Invalid "ProductID" count:     4077
+Invalid "ProductName" count:   2876
+Invalid "Quantity" count:      293
+Invalid "UnitPrice" count:     0
+Invalid "Date" count:          0
+Invalid "CustomerID" count:    103381
+Invalid "Country" count:       0
+
